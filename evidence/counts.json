@@ -1,0 +1,56 @@
+{
+  "w035": {
+    "background": 737086,
+    "ink": 334035,
+    "outside_mask": 62129,
+    "invalid": 0,
+    "z_min": 3451.380615234375,
+    "z_max": 5483.22412109375
+  },
+  "w039": {
+    "background": 393791,
+    "ink": 182429,
+    "outside_mask": 2519,
+    "invalid": 0,
+    "z_min": 3936.356689453125,
+    "z_max": 4897.94873046875
+  },
+  "w040": {
+    "background": 913009,
+    "ink": 716725,
+    "outside_mask": 28932,
+    "invalid": 0,
+    "z_min": 3080.74365234375,
+    "z_max": 8066.41259765625
+  },
+  "w041": {
+    "background": 325745,
+    "ink": 229884,
+    "outside_mask": 1537,
+    "invalid": 0,
+    "z_min": 4258.27587890625,
+    "z_max": 7718.71435546875
+  },
+  "w044": {
+    "background": 739010,
+    "ink": 451297,
+    "outside_mask": 4172,
+    "invalid": 0,
+    "z_min": 6142.9326171875,
+    "z_max": 7075.19970703125
+  },
+  "union": {
+    "scan": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+    "axis_order": "zyx",
+    "radius": 2,
+    "classes": {
+      "0": "ignore",
+      "1": "background",
+      "2": "ink"
+    },
+    "background": 13893025,
+    "ink": 8547542,
+    "removed_conflicts": 12028,
+    "chunks": 692
+  }
+}

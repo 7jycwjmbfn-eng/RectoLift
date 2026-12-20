@@ -1,0 +1,16 @@
+cache/
+dataset/
+external/
+bench/
+__pycache__/
+.venv/
+*.pyc
+.ruff_cache/
+measurements/
+*.pt
+*.npz
+*.npy
+*.parquet
+*.zarr/
+*.tif
+*.tiff

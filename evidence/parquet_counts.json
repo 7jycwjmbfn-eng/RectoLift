@@ -1,0 +1,37 @@
+{
+  "w035": {
+    "runs": 11082,
+    "points": 1070247,
+    "ink": 333599,
+    "background": 736648,
+    "conflict_pixels": 874
+  },
+  "w039": {
+    "runs": 5675,
+    "points": 575739,
+    "ink": 182190,
+    "background": 393549,
+    "conflict_pixels": 481
+  },
+  "w040": {
+    "runs": 19650,
+    "points": 1627606,
+    "ink": 715658,
+    "background": 911948,
+    "conflict_pixels": 2128
+  },
+  "w041": {
+    "runs": 4732,
+    "points": 555280,
+    "ink": 229710,
+    "background": 325570,
+    "conflict_pixels": 349
+  },
+  "w044": {
+    "runs": 9502,
+    "points": 1189424,
+    "ink": 450856,
+    "background": 738568,
+    "conflict_pixels": 883
+  }
+}
