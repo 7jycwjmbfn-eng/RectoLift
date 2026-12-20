@@ -62,3 +62,17 @@ Seed 43 accounts for most of the average gain. Seed 89 regressed on all three me
 ## Environment
 
 Python 3.12, NumPy 2.5.4, SciPy 1.18.1, tifffile 2026.10.15, Zarr 2.18.7, numcodecs 0.15.2 and PyArrow 26.0.0. The optional benchmark used PyTorch 2.11.0+cu128 and scikit-learn 1.9.1 on an RTX 5090 D v2. A second run of all six training jobs reproduced all six JSON score files byte for byte on this machine. Training may vary on other hardware or library versions. See [source attribution and terms](README.md#sources-and-terms).
+
+## Follow-up on seed sensitivity
+
+The initial AP difference did not replicate reliably. We kept the original sampling, CT blocks, labels, training code and evaluation fixed and ran seven additional paired initializations (101 through 107). These are repetitions on the same external scroll, with no new test data.
+
+| Seeds | AP grid | AP lift | Lift AP wins | Mean AP change | 95% paired t interval across seeds |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original 3 | 0.17940 | 0.19414 | 2/3 | +0.01474 | −0.04900 to +0.07848 |
+| Additional 7 | 0.19033 | 0.19070 | 2/7 | +0.00037 | −0.01755 to +0.01829 |
+| Combined 10 | 0.18705 | 0.19173 | 4/10 | +0.00468 | −0.01040 to +0.01977 |
+
+The additional runs changed mean AUROC from 0.54538 to 0.54832 and FPR80 from 0.75048 to 0.74860. All three intervals include zero. The intervals describe variation across initializations on a fixed benchmark. They say nothing about uncertainty across scrolls. Use the tool for alignment and data conversion. A detection gain remains unproven.
+
+Run **python replicate.py external** after the data preparation described in the README to repeat the 14 extra jobs. Run **python paired.py** to recompute the table directly from the committed JSON files.

@@ -8,7 +8,7 @@ The included recipe reconstructs **5,018,296 labelled point centres** from five 
 
 ![Reprojection error by winding and paired cross-scroll average precision](evidence/results.png)
 
-On 50 held-out tiles, mean absolute intensity error fell from **13.228 to 0.538** on an 8-bit scale against a simple grid-origin projection. This measures agreement with the render. Cross-scroll ink detection is still weak. Two of three paired training runs improved on PHerc0846B and one regressed.
+On 50 held-out tiles, mean absolute intensity error fell from **13.228 to 0.538** on an 8-bit scale against a simple grid-origin projection. This measures agreement with the render. Cross-scroll ink detection is still weak. Only 4 of 10 paired runs improved AP on PHerc0846B. The [seven additional seeds](REPORT.md#follow-up-on-seed-sensitivity) gave a mean AP change of +0.00037. The plot above shows the original three pairs.
 
 ## Reproduce the PHerc0139 conversion
 
@@ -20,6 +20,7 @@ cd RectoLift
 python -m pip install -r requirements.txt
 python -m unittest -v
 python summarize.py
+python paired.py
 ```
 
 These tests and the evidence summary work offline after installation. To fetch the public meshes, scan metadata, supervision masks and ink maps and build local targets, run
